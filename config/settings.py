@@ -54,8 +54,10 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     # Third-party
     "rest_framework",
+    "rest_framework_simplejwt.token_blacklist",
     # Local
     "accounts",
+    "store",
     # Swagger
     "drf_spectacular"
 ]
@@ -94,7 +96,14 @@ AUTH_USER_MODEL = "accounts.User"
 CORS_ALLOW_ALL_ORIGINS = True
 
 CORS_ALLOWED_ORIGINS = [
-    "http://localhost",  # For testing
+    "http://localhost:5173",  # Vue dev server
+    "http://localhost:5174",  # Vue dev server alt
+    "http://localhost:5175",  # Vue dev server alt
+    "http://localhost:3000",  # Alternative dev port
+    "http://localhost",       # For testing
+    "http://127.0.0.1:5173",  # Alt Vue dev server
+    "http://127.0.0.1:5174",  # Alt Vue dev server
+    "http://127.0.0.1:5175",  # Alt Vue dev server
 ]
 
 
